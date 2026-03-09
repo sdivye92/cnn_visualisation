@@ -1,0 +1,8 @@
+torch
+torchvision
+streamlit
+captum
+matplotlib
+numpy
+pillow
+torchinfo
